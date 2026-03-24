@@ -13,6 +13,7 @@ import java.time.LocalDateTime;
 
 class Matricula {
     
+    //Asociacion
     private Curso curso;
     
     private LocalDateTime FechaRealizada;
@@ -23,6 +24,20 @@ class Matricula {
         this.FechaRealizada = FechaRealizada;
         this.FechaCancelacion = FechaCancelacion;
     }
+
+    public Curso getCurso() {
+        return curso;
+    }
+
+    public LocalDateTime getFechaRealizada() {
+        return FechaRealizada;
+    }
+
+    public LocalDateTime getFechaCancelacion() {
+        return FechaCancelacion;
+    }
+    
+    
 
    
     

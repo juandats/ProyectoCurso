@@ -18,14 +18,15 @@ public class Curso {
     
     
    //asociaciónes 
-    
    private Periodo periodo;
    private Docente docente;
    private Asignatura asignatura;
-   private List<Horario> horarios = new ArrayList<>();
    
+   //Asociaciones
+   private List<Horario> horarios = new ArrayList<>();
    private List<Cupo> cupos = new ArrayList<>();
 
+   
     public Curso(short grupo, short totalCupos, Periodo periodo, Asignatura asignatura, Horario horario) {
         this.grupo = grupo;
         this.totalCupos = totalCupos;

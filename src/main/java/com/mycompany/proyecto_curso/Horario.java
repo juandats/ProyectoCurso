@@ -12,6 +12,9 @@ import java.time.LocalTime;
  *
  * @author Sala Sistemas
  */
+
+//Nota 1.0
+
 public class Horario {
     
     private LocalTime Hora_Inicio;

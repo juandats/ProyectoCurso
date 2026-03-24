@@ -8,16 +8,31 @@ package com.mycompany.proyecto_curso;
  *
  * @author Sala Sistemas
  */
+
+//Nota 1.0
+
+
 public class Estudiante extends Persona{
     
     private short codigoEstudiante;
-    private Tabulado tabulado;
+    
+    private Programa programa;
 
-    public Estudiante(short codigoEstudiante, Tabulado tabulado, short nuip, String nombres, String apellidos, Genero genero) {
+    public Estudiante(short codigoEstudiante, Programa programa, short nuip, String nombres, String apellidos, Genero genero) {
         super(nuip, nombres, apellidos, genero);
         this.codigoEstudiante = codigoEstudiante;
-        this.tabulado = tabulado;
+        this.programa = programa;
     }
+
+    public short getCodigoEstudiante() {
+        return codigoEstudiante;
+    }
+
+    public Programa getPrograma() {
+        return programa;
+    }
+
+    
 
     
     

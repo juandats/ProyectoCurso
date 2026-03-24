@@ -15,9 +15,5 @@ public class Docente extends Persona {
     public Docente(String profesion, short nuip, String nombres, String apellidos, Genero genero) {
         super(nuip, nombres, apellidos, genero);
         this.profesion = profesion;
-    }
-
-    
-    
-    
+    } 
 }

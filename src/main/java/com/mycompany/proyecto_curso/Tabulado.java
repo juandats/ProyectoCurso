@@ -13,10 +13,30 @@ import java.util.List;
  *
  * @author Sala Sistemas
  */
-class Tabulado {
+
+//Nota 1.0
+
+
+public class Tabulado {
 
     private List<Matricula> Matricula = new ArrayList<>();
     
+    //Asociacion
+    private Estudiante estudiante;
+
+    public Tabulado(Estudiante estudiante) {
+        this.estudiante = estudiante;
+    }
+
+    public List<Matricula> getMatricula() {
+        return Matricula;
+    }
+
+    public Estudiante getEstudiante() {
+        return estudiante;
+    }
+    
+        
     
     
 }

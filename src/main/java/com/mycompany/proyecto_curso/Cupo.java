@@ -12,7 +12,17 @@ public class Cupo {
     
     private short cantidad;
     private short disponibles;
-    private Horario horario;
+    
+    //Asociacion
+    private Programa programa;
+
+    public Cupo(short cantidad, short disponibles, Programa programa) {
+        this.cantidad = cantidad;
+        this.disponibles = disponibles;
+        this.programa = programa;
+    }
+    
+    
     
     
 }

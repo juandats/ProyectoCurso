@@ -8,6 +8,9 @@ package com.mycompany.proyecto_curso;
  *
  * @author Sala Sistemas
  */
+
+//Nota 1.0
+
 public class Programa {
     
     private short codigo;
